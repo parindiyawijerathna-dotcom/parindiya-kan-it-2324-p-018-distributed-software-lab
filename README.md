@@ -1,1 +1,3 @@
-# parindiya-kan-it-2324-p-018-distributed-software-lab
+My Name: T.M.A.Parindiya Wijerathne
+Course: HNDIT
+This is my GitHub lab work.
